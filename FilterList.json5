@@ -1,0 +1,79 @@
+// What 凪ガード blocks and hides. The app comes with this file and can download a newer copy of it.
+// Raise "version" with every change: the day it was made, then a number for that day. An app that
+// already has this version or a higher one ignores the file. Run the tests before publishing it,
+// because it reaches every user at once.
+{
+    "version": 2026122301,
+
+    // Each entry covers the host and its subdomains, and only when another site loads it.
+    // Every ad host was seen loading on Japanese sites in December 2026.
+    // html-load.com and its mirrors, which put ads back on some sites, are left out on purpose:
+    // blocking them leaves sites such as J-CAST blank behind a warning dialog.
+    "japaneseHosts": [
+        "yads.c.yimg.jp", "yads.yjtag.yahoo.co.jp", "flvcdn.net", // LINE Yahoo
+        "adingo.jp", "fluctssp.smt.docomo.ne.jp", // fluct
+        "microad.jp", "microad.net", // MicroAd
+        "genieesspv.jp", "geniee.jp", "gsspcln.jp", // Geniee
+        "adtdp.com", "amoad.com", "caprofitx.com", // CyberAgent
+        "i-mobile.co.jp", // i-mobile
+        "zucks.net", "zucks.net.zimg.jp", // Zucks
+        "logly.co.jp", "popin.cc", "taxel.jp", // Paid links shown as recommended articles
+        "impact-ad.jp", "socdm.com", "ad-stir.com", "gmossp-sp.jp", "flux-cdn.com",
+        "anymind360.com", "relaido.jp", "speee-ad.akamaized.net", "ust-ad.com",
+        "addlv.smt.docomo.ne.jp", "ladsp.com", "uncn.jp", "fout.jp", "gssprt.jp",
+        "admatrix.jp", "polymorphicads.jp"
+    ],
+    "globalHosts": [
+        "doubleclick.net", "googlesyndication.com", "googletagservices.com",
+        "googleadservices.com", "adtrafficquality.google", // Google
+        "taboola.com", "outbrain.com", // Paid links shown as recommended articles
+        "criteo.com", "criteo.net", "amazon-adsystem.com", "rubiconproject.com",
+        "pubmatic.com", "openx.net", "adnxs.com", "casalemedia.com", "media.net",
+        "creativecdn.com", "rtbhouse.com", "gumgum.com", "adform.net",
+        "smartadserver.com", "adsrvr.org", "crwdcntrl.net", "bidswitch.net",
+        "teads.tv", "a-mo.net", "onetag-sys.com", "3lift.com", "360yield.com",
+        "1rx.io", "smadex.com", "ccgateway.net", "pbxai.com", "delivrfy.cloud",
+        "fireworkadservices1.com", "browsiprod.com", "videoo.tv", "adnami.io",
+        "adsafeprotected.com", "intentiq.com", "id5-tech.io", "openxcdn.net",
+        "fastclick.net", "4dex.io", "presage.io", "spadsync.com", "unrulymedia.com",
+        "sparteo.com", "lijit.com", "mainroll.com", "richaudience.com", "hubvisor.io"
+    ],
+    "trackerHosts": [
+        "google-analytics.com", "analytics.google.com", "b.yjtag.jp", "nakanohito.jp",
+        "ads-twitter.com", "smartnews-ads.com"
+    ],
+
+    // Slots that stay behind as blank boxes once the scripts above are blocked.
+    // Keep [data-ad-slot]: a bare ins.adsbygoogle is bait. Scripts on Sanspo, Nikkan Sports and
+    // TRILL check whether it is hidden and, if so, rewrite the page without any of these rules.
+    "googleSlots": [
+        "ins.adsbygoogle[data-ad-slot]", "[id^='div-gpt-ad']", "[id^='google_ads_iframe']"
+    ],
+    "siteSlots": {
+        "4gamer.net": ".SP_JACK, .top_ad, .timeline_middle_banner",
+        "alfalfalfa.com": "#jp-footer iframe",
+        "bunshun.jp": ".ad-banner",
+        "cosme.net": ".atcosme-HeaderAd",
+        "daily.co.jp": ".adv",
+        "eiga.com": ".adBox-a",
+        "esuteru.com": "#jp-footer iframe",
+        "excite.co.jp": "[id^='gpt_sp_']",
+        "fnn.jp": ".ad-bnr",
+        "gizmodo.jp": "[class*='loglyItem']",
+        "grapee.jp": ".ads_1st, [class*='mod-ads-area']",
+        "hamusoku.com": "#jp-footer iframe",
+        "impress.co.jp": ".ad.rect",
+        "itainews.com": "#jp-footer iframe",
+        "jiji.com": ".RectangleAd",
+        "jorudan.co.jp": "[id^='Ads_google']",
+        "maidonanews.jp": ".module-ad, .module-list-articles__ad",
+        "mainichi.jp": ".l-inner-ad, [id^='ad-sp-']",
+        "news.livedoor.com": "[class*='ads-google']",
+        "nikkansports.com": "[id^='adUnit'], .ad320x50",
+        "rocketnews24.com": ".ad300x250, .ad-sticky, .ad-icons",
+        "sanspo.com": ".gptAd, .gStickyAd",
+        "tenki.jp": "[id^='tenki-ad-'], #ad-lite-recommend-wrap",
+        "toyokeizai.net": ".ad-container",
+        "trilltrill.jp": ".js-overlay-ads"
+    }
+}
