@@ -3,7 +3,7 @@
 // already has this version or a higher one ignores the file. Run the tests before publishing it,
 // because it reaches every user at once.
 {
-    "version": 2026122401,
+    "version": 2026122402,
 
     // Each entry covers the host and its subdomains, and only when another site loads it.
     // Every ad host was seen loading on Japanese sites in December 2026.
@@ -28,6 +28,7 @@
         "doubleclick.net", "googlesyndication.com", "googletagservices.com",
         "googleadservices.com", "adtrafficquality.google", // Google
         "taboola.com", "outbrain.com", // Paid links shown as recommended articles
+        "gliacloud.com", // Floating video player that mixes ads with a site's own clips
         "criteo.com", "criteo.net", "amazon-adsystem.com", "rubiconproject.com",
         "pubmatic.com", "openx.net", "adnxs.com", "casalemedia.com", "media.net",
         "creativecdn.com", "rtbhouse.com", "gumgum.com", "adform.net",
