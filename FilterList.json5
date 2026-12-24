@@ -1,9 +1,9 @@
-// What 凪ガード blocks and hides. The app comes with this file and can download a newer copy of it.
+// What ジャマナシ blocks and hides. The app comes with this file and can download a newer copy of it.
 // Raise "version" with every change: the day it was made, then a number for that day. An app that
 // already has this version or a higher one ignores the file. Run the tests before publishing it,
 // because it reaches every user at once.
 {
-    "version": 2026122301,
+    "version": 2026122401,
 
     // Each entry covers the host and its subdomains, and only when another site loads it.
     // Every ad host was seen loading on Japanese sites in December 2026.
@@ -17,7 +17,8 @@
         "adtdp.com", "amoad.com", "caprofitx.com", // CyberAgent
         "i-mobile.co.jp", // i-mobile
         "zucks.net", "zucks.net.zimg.jp", // Zucks
-        "logly.co.jp", "popin.cc", "taxel.jp", // Paid links shown as recommended articles
+        "logly.co.jp", "popin.cc", "taxel.jp", "adapf.com", // Paid links shown as recommended articles
+        "enhance.co.jp", // RISE
         "impact-ad.jp", "socdm.com", "ad-stir.com", "gmossp-sp.jp", "flux-cdn.com",
         "anymind360.com", "relaido.jp", "speee-ad.akamaized.net", "ust-ad.com",
         "addlv.smt.docomo.ne.jp", "ladsp.com", "uncn.jp", "fout.jp", "gssprt.jp",
@@ -40,7 +41,7 @@
     ],
     "trackerHosts": [
         "google-analytics.com", "analytics.google.com", "b.yjtag.jp", "nakanohito.jp",
-        "ads-twitter.com", "smartnews-ads.com"
+        "ads-twitter.com", "smartnews-ads.com", "d2-apps.net", "zemanta.com"
     ],
 
     // Slots that stay behind as blank boxes once the scripts above are blocked.
@@ -52,6 +53,7 @@
     "siteSlots": {
         "4gamer.net": ".SP_JACK, .top_ad, .timeline_middle_banner",
         "alfalfalfa.com": "#jp-footer iframe",
+        "asahi.com": "li:has(> [id^='ad-rellink']), .list-ad",
         "bunshun.jp": ".ad-banner",
         "cosme.net": ".atcosme-HeaderAd",
         "daily.co.jp": ".adv",
@@ -59,20 +61,25 @@
         "esuteru.com": "#jp-footer iframe",
         "excite.co.jp": "[id^='gpt_sp_']",
         "fnn.jp": ".ad-bnr",
-        "gizmodo.jp": "[class*='loglyItem']",
+        "gizmodo.jp": "[class*='loglyItem'], [class*='bodyAd_']",
         "grapee.jp": ".ads_1st, [class*='mod-ads-area']",
         "hamusoku.com": "#jp-footer iframe",
         "impress.co.jp": ".ad.rect",
         "itainews.com": "#jp-footer iframe",
         "jiji.com": ".RectangleAd",
         "jorudan.co.jp": "[id^='Ads_google']",
+        "joshi-spa.jp": ".post_ad, .ad-widget",
+        "jprime.jp": ".ad-top-header, .m-self-interstitial",
         "maidonanews.jp": ".module-ad, .module-list-articles__ad",
         "mainichi.jp": ".l-inner-ad, [id^='ad-sp-']",
         "news.livedoor.com": "[class*='ads-google']",
         "nikkansports.com": "[id^='adUnit'], .ad320x50",
+        "otonanswer.jp": ".header-box, .side-box-repeat > [style^='min-height']",
+        "realsound.jp": ".paragraphAd",
         "rocketnews24.com": ".ad300x250, .ad-sticky, .ad-icons",
         "sanspo.com": ".gptAd, .gStickyAd",
         "tenki.jp": "[id^='tenki-ad-'], #ad-lite-recommend-wrap",
+        "togetter.com": ".ad_rectangle",
         "toyokeizai.net": ".ad-container",
         "trilltrill.jp": ".js-overlay-ads"
     }
