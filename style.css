@@ -1,0 +1,13 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #f5f5ed; color: #123333; font: 16px/1.8 -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+header { background: #1c6654; padding: 14px 20px; }
+header a { color: #fff; font-weight: 700; text-decoration: none; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 20px 64px; }
+h1 { display: flex; align-items: center; gap: 14px; font-size: 1.5rem; line-height: 1.4; }
+h1 img { border-radius: 14px; }
+h2 { margin-top: 2em; font-size: 1.15rem; }
+h3 { margin: 1.6em 0 0; font-size: 1rem; }
+h3 + p { margin-top: .3em; }
+a { color: #1c6654; }
+li { margin-bottom: .4em; }
+.date { margin-top: 2.5em; font-size: .9rem; opacity: .75; }
