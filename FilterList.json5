@@ -3,7 +3,7 @@
 // already has this version or a higher one ignores the file. Run the tests before publishing it,
 // because it reaches every user at once.
 {
-    "version": 2026122402,
+    "version": 2026122501,
 
     // Each entry covers the host and its subdomains, and only when another site loads it.
     // Every ad host was seen loading on Japanese sites in December 2026.
@@ -54,7 +54,7 @@
     "siteSlots": {
         "4gamer.net": ".SP_JACK, .top_ad, .timeline_middle_banner",
         "alfalfalfa.com": "#jp-footer iframe",
-        "asahi.com": "li:has(> [id^='ad-rellink']), .list-ad",
+        "asahi.com": "li:has(> [id^='ad-rellink']), .list-ad, .p-topBanner, .p-ad__container, .p-kurashi__listItem:has(> [id^='sp_top_'], > [id^='div-gpt-ad'])",
         "bunshun.jp": ".ad-banner",
         "cosme.net": ".atcosme-HeaderAd",
         "daily.co.jp": ".adv",
@@ -69,7 +69,8 @@
         "itainews.com": "#jp-footer iframe",
         "jiji.com": ".RectangleAd",
         "jorudan.co.jp": "[id^='Ads_google']",
-        "joshi-spa.jp": ".post_ad, .ad-widget",
+        // Only while it is empty: on desktop pages this box also holds featured articles.
+        "joshi-spa.jp": ".post_ad, .ad-widget, .mainColumnBannerArea:not(:has(*))",
         "jprime.jp": ".ad-top-header, .m-self-interstitial",
         "maidonanews.jp": ".module-ad, .module-list-articles__ad",
         "mainichi.jp": ".l-inner-ad, [id^='ad-sp-']",
