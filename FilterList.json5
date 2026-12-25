@@ -3,7 +3,7 @@
 // already has this version or a higher one ignores the file. Run the tests before publishing it,
 // because it reaches every user at once.
 {
-    "version": 2026122501,
+    "version": 2026122502,
 
     // Each entry covers the host and its subdomains, and only when another site loads it.
     // Every ad host was seen loading on Japanese sites in December 2026.
@@ -52,28 +52,38 @@
         "ins.adsbygoogle[data-ad-slot]", "[id^='div-gpt-ad']", "[id^='google_ads_iframe']"
     ],
     "siteSlots": {
+        "47news.jp": "#gStickyAd",
         "4gamer.net": ".SP_JACK, .top_ad, .timeline_middle_banner",
+        "4travel.jp": ".bp_floatingBanner_wrap",
         "alfalfalfa.com": "#jp-footer iframe",
+        "allabout.co.jp": "#sys-aa-pc-overlay",
         "asahi.com": "li:has(> [id^='ad-rellink']), .list-ad, .p-topBanner, .p-ad__container, .p-kurashi__listItem:has(> [id^='sp_top_'], > [id^='div-gpt-ad'])",
+        "ascii.jp": "#amaznav",
         "bunshun.jp": ".ad-banner",
         "cosme.net": ".atcosme-HeaderAd",
+        "crank-in.net": "#slide_ad_pc_top",
         "daily.co.jp": ".adv",
+        "dic.pixiv.net": "#bottom_fixed_ad",
         "eiga.com": ".adBox-a",
         "esuteru.com": "#jp-footer iframe",
         "excite.co.jp": "[id^='gpt_sp_']",
+        "famitsu.com": "div:has(> div > #ftc-s_all_ol_gam)",
         "fnn.jp": ".ad-bnr",
         "gizmodo.jp": "[class*='loglyItem'], [class*='bodyAd_']",
         "grapee.jp": ".ads_1st, [class*='mod-ads-area']",
         "hamusoku.com": "#jp-footer iframe",
         "impress.co.jp": ".ad.rect",
         "itainews.com": "#jp-footer iframe",
-        "jiji.com": ".RectangleAd",
+        "jiji.com": ".RectangleAd, #sp-overlay",
+        "jisin.jp": "#sp_detail_overlay",
         "jorudan.co.jp": "[id^='Ads_google']",
         // Only while it is empty: on desktop pages this box also holds featured articles.
         "joshi-spa.jp": ".post_ad, .ad-widget, .mainColumnBannerArea:not(:has(*))",
         "jprime.jp": ".ad-top-header, .m-self-interstitial",
+        "kurashiru.com": "#footer_banner_app:has([id^='div-gpt-ad'])",
         "maidonanews.jp": ".module-ad, .module-list-articles__ad",
         "mainichi.jp": ".l-inner-ad, [id^='ad-sp-']",
+        "mapion.co.jp": ".mobile-ad-banner",
         "news.livedoor.com": "[class*='ads-google']",
         "nikkansports.com": "[id^='adUnit'], .ad320x50",
         "otonanswer.jp": ".header-box, .side-box-repeat > [style^='min-height']",
@@ -82,7 +92,48 @@
         "sanspo.com": ".gptAd, .gStickyAd",
         "tenki.jp": "[id^='tenki-ad-'], #ad-lite-recommend-wrap",
         "togetter.com": ".ad_rectangle",
-        "toyokeizai.net": ".ad-container",
+        "toyokeizai.net": ".ad-container, #sticky-ads",
         "trilltrill.jp": ".js-overlay-ads"
+    },
+
+    // Read from version 1.1 on: things that lie over a page but are no ads. Version 1.0 skips the
+    // three groups below. Every entry was seen on a Japanese site in December 2026.
+    // Leave out whatever keeps the page from scrolling while it is open. A rule can hide such a
+    // window, but the page would stay stuck. Blocking the script that opens it, as for Promolayer, is fine.
+    "nuisanceHosts": [
+        "webpush.jp", // COINS, asks to allow notifications
+        "promolayer.io" // Promolayer, promotional windows
+    ],
+    "nuisances": [
+        "#onetrust-banner-sdk", ".onetrust-pc-dark-filter", // OneTrust, cookie notice
+        ".cookie_consent-banner-wrapper", // STRIGHT, cookie notice
+        "#ensNotifyBanner", // Ensighten, cookie notice
+        "[id^='hs-web-interactives-']", // HubSpot, promotional windows
+        "[class^='adjust-sb_banner']", // Adjust, invitation to install an app
+        "#credential_picker_container", "#credential_picker_iframe" // Google, invitation to sign in
+    ],
+    "siteNuisances": {
+        "animatetimes.com": "#cookie-agreement",
+        "balmuda.com": ".section--cookie",
+        "booklive.jp": ".sfmc-popup-img-only",
+        "cookpad.com": "[data-gtag-event-action-value='ClickAppDownloadButton']",
+        "delishkitchen.tv": ".app-banner, .delish-floating-button",
+        "dentsu.co.jp": ".gdpr-bg",
+        "diamond.jp": ".sidefloat-root",
+        "doda.jp": ".appBannerShow > .banner",
+        "hatena.ne.jp": ".link-app-banner-overlay",
+        "impress.co.jp": "#ipc_cookie_confirmation",
+        "konami.com": "#salebnr",
+        "kurashiru.com": ".header-app-banner, .DlyRankingW2AModal-wrapper, .DlyW2aSlideUpModal-wrapper",
+        "mainichi.jp": ".popuppanel, #pi-pc-all-popupleft, #pi-pc-article-slidein, #pianoj_ribbon",
+        "newspicks.com": "#page-main-contents [role='dialog'][aria-modal='false']",
+        "nikkei.com": "[data-k2-component-name='k2-privacy-notification-component'], [data-k2-component-name='k2-rtoaster'] > [class*='campaign_']",
+        "rakuten.co.jp": "[irc='SdmLogin'] > [class*='display-floating']",
+        "sankei.com": "#consent-wrapper",
+        "sansan.com": "[x-data='cookieConsent']",
+        "sanspo.com": "#consent-wrapper",
+        "shonenjumpplus.com": ".js-top-modal-window-container",
+        "travel.rakuten.co.jp": ".sp_fbnr",
+        "tullys.co.jp": ".cm-Cookie"
     }
 }
